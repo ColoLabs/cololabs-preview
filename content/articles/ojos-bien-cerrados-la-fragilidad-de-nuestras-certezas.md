@@ -6,7 +6,7 @@ Lang: es
 Authors: Hernan J. Larrea
 Summary: Una lectura de Eyes Wide Shut más allá de lo evidente.
 
-*Que intenta contarnos Eyes Wide Shut más alla de lo evidente?*
+*¿Qué intenta contarnos Eyes Wide Shut más allá de lo evidente?*
 
 Hay películas cuya trama puede resumirse en unas pocas líneas y, sin embargo, dejan preguntas que no caben en ese resumen. En *Eyes Wide Shut*, Stanley Kubrick sigue a Bill Harford, un médico neoyorquino que, después de una confesión incómoda de su esposa Alice, sale de noche y atraviesa una sucesión de encuentros cada vez más extraños. Ese es el relato. Pero no creo que sea el verdadero centro de la película.
 
@@ -70,7 +70,7 @@ Tal vez madurar no consista en reemplazar una certeza por otra, sino en aprender
 
 ## Para seguir explorando
 
-- **El proceso**, de Franz Kafka (novela publicada en 1925), y su adaptación cinematográfica, **El proceso** (*The Trial*, 1962), dirigida por Orson Welles. Ambas exploran la vulnerabilidad del individuo frente a estructuras de poder cuyas reglas, jerarquías y mecanismos apenas puede comprender. Al igual que Bill Harford, Josef K. descubre los límites de su autonomía ante un sistema que lo excede.
-- **La conversación** (*The Conversation*, 1974), de Francis Ford Coppola. A través de un especialista en vigilancia, la película explora los límites del conocimiento, la identidad profesional y la responsabilidad moral. Tener acceso a información privilegiada no equivale a comprender la realidad, del mismo modo que tener acceso a determinados círculos no equivale a pertenecer a ellos.
+- **El proceso**, de Franz Kafka (novela publicada en 1925), y su adaptación cinematográfica, **El proceso** (*The Trial*, 1962), dirigida por Orson Welles. Ambas muestran la vulnerabilidad del individuo frente a estructuras de poder cuyas reglas, jerarquías y mecanismos apenas puede comprender. Al igual que Bill Harford, Josef K. descubre que su autonomía termina donde empieza un sistema que lo excede.
+- **La conversación** (*The Conversation*, 1974), de Francis Ford Coppola. La película sigue a un especialista en vigilancia y pone en juego su identidad profesional y su responsabilidad moral. Tener acceso a información privilegiada no equivale a comprender la realidad.
 
-Estas recomendaciones buscan prolongar la reflexión social, epistemológica y moral del artículo, sin revelar los desenlaces de las obras.
+Sin spoilers de los desenlaces.
