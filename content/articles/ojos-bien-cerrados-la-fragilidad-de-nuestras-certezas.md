@@ -4,9 +4,9 @@ Category: Random
 Slug: ojos-bien-cerrados-la-fragilidad-de-nuestras-certezas
 Lang: es
 Authors: Hernan J. Larrea
-Summary: Una lectura de Eyes Wide Shut más allá de los celos y el matrimonio.
+Summary: Una lectura de Eyes Wide Shut más allá de lo evidente.
 
-*Una lectura de Eyes Wide Shut más allá de los celos y el matrimonio.*
+*Que intenta contarnos Eyes Wide Shut más alla de lo evidente?*
 
 Hay películas cuya trama puede resumirse en unas pocas líneas y, sin embargo, dejan preguntas que no caben en ese resumen. En *Eyes Wide Shut*, Stanley Kubrick sigue a Bill Harford, un médico neoyorquino que, después de una confesión incómoda de su esposa Alice, sale de noche y atraviesa una sucesión de encuentros cada vez más extraños. Ese es el relato. Pero no creo que sea el verdadero centro de la película.
 
