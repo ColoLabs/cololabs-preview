@@ -67,3 +67,10 @@ Hay, sin embargo, una tensión final: aunque el mundo restrinja nuestra libertad
 *Eyes Wide Shut* no me parece, en última instancia, una película sobre un hombre que descubre la verdad. Es la historia de alguien que descubre que su verdad era una superficie, y que detrás hay otras dimensiones que quizás nunca llegue a comprender.
 
 Tal vez madurar no consista en reemplazar una certeza por otra, sino en aprender a vivir sin la garantía de que alguna vez veremos el cuadro completo.
+
+## Para seguir explorando
+
+- **El proceso**, de Franz Kafka (novela publicada en 1925), y su adaptación cinematográfica, **El proceso** (*The Trial*, 1962), dirigida por Orson Welles. Ambas exploran la vulnerabilidad del individuo frente a estructuras de poder cuyas reglas, jerarquías y mecanismos apenas puede comprender. Al igual que Bill Harford, Josef K. descubre los límites de su autonomía ante un sistema que lo excede.
+- **La conversación** (*The Conversation*, 1974), de Francis Ford Coppola. A través de un especialista en vigilancia, la película explora los límites del conocimiento, la identidad profesional y la responsabilidad moral. Tener acceso a información privilegiada no equivale a comprender la realidad, del mismo modo que tener acceso a determinados círculos no equivale a pertenecer a ellos.
+
+Estas recomendaciones buscan prolongar la reflexión social, epistemológica y moral del artículo, sin revelar los desenlaces de las obras.
